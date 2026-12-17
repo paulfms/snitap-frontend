@@ -1,6 +1,6 @@
 # Snitap
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-snitap-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/snitap-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ A roller-skate product page uses moving type, layered photography, and a lifesty
 | [`index.html`](./index.html) | Organizes the product introduction, scrolling banner, and photo gallery. |
 | [`styles`](./styles) | CSS controls the composition, transitions, and keyframe animations. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-snitap-frontend/blob/5ea4722581c77498e262803aeeae92d9e3263e38/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/snitap-frontend/blob/5ea4722581c77498e262803aeeae92d9e3263e38/README.md)
 
 ## How to test locally
 

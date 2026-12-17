@@ -1,6 +1,6 @@
 # Snitap
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-snitap-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/snitap-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Página de patins que apresenta a marca por meio de texto animado, fotos em cama
 | [`index.html`](./index.html) | Organiza a apresentação do produto, o banner e a galeria de fotos. |
 | [`styles`](./styles) | O CSS controla a composição, as transições e as animações por quadros-chave. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-snitap-frontend/blob/5ea4722581c77498e262803aeeae92d9e3263e38/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/snitap-frontend/blob/5ea4722581c77498e262803aeeae92d9e3263e38/README.md)
 
 ## Como testar localmente
 
