@@ -1,36 +1,34 @@
-![image](https://github.com/paulfms/projeto-snitap-frontend/assets/15272145/1271af70-2287-4b72-b951-8e009786f9ea)
+# Snitap
 
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-snitap-frontend/)
 
-<h1 align="center"> Snitap | Patins ⛸ </h1>
-<p align="center"> Criado no dia 10/06/2024 </p>
+## About
 
-## ☀️ Sobre
-O Projeto Snitap (Patins) do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos de HTML e CSS Avançado aprendidos em aulas de forma prática.
+A roller-skate product page uses moving type, layered photography, and a lifestyle gallery to introduce the brand.
 
-Nesse projeto foi implementado a funcionalidade de animação com CSS, seguido dos conceitos de:
+## Screenshots across devices
 
-- HTML
-- CSS
-- CSS Nesting
-- Grid-Template-Areas
-- Grid-Area
-- Flexbox
-- @keyframes
-- Transition
-- Transform
-- Translate
-- Box-Shadow
-- Gradient
-- Animation
+![Snitap · Desktop](./docs/screenshots/desktop.jpg)
 
+| Tablet | Mobile |
+| --- | --- |
+| ![Snitap · Tablet](./docs/screenshots/tablet.jpg) | ![Snitap · Mobile](./docs/screenshots/mobile.jpg) |
 
+## Technologies and structure
 
-## 🔗 Projeto em produção
+| Location | Responsibility |
+| --- | --- |
+| [`index.html`](./index.html) | Organizes the product introduction, scrolling banner, and photo gallery. |
+| [`styles`](./styles) | CSS controls the composition, transitions, and keyframe animations. |
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-snitap-frontend/
+[Original project notes and acknowledgments](https://github.com/paulfms/projeto-snitap-frontend/blob/5ea4722581c77498e262803aeeae92d9e3263e38/README.md)
 
-## 🎉 Reconhecimento
+## How to test locally
 
-Rocketseat e Sirius,
+From the repository root, serve the files with Python 3 and open <http://localhost:8000>.
 
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor do aprendizado no desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Mayk Brito </b> por esse primeiro módulo com conteúdos ricos em conceitos e didática fantástica.
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Watch the rotating hero text, then scroll to the photo gallery and hover over a photo.
